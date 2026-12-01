@@ -1,5 +1,5 @@
 {
- "app_store_build": "3.24.38",
+ "app_store_build": "3.24.41",
  "deductions": {
   "jwa-dashboard-feed:44ec1b9095916674795d34bcafc444e3": {
    "decided_at": "2026-11-27T08:16:41Z",
@@ -362,6 +362,15 @@
       "lowest": 35.0,
       "neighbours": null,
       "omega": false
+     },
+     "2026-12-01_07-55-50": {
+      "allowed": [],
+      "captured_at": "2026-12-01T07:55:57Z",
+      "copies": 3,
+      "leaderboard": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League",
+      "lowest": 33.0,
+      "neighbours": null,
+      "omega": false
      }
     }
    },
@@ -561,6 +570,15 @@
       "copies": 1,
       "leaderboard": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League",
       "lowest": 35.0,
+      "neighbours": null,
+      "omega": false
+     },
+     "2026-12-01_07-55-50": {
+      "allowed": [],
+      "captured_at": "2026-12-01T07:55:57Z",
+      "copies": 2,
+      "leaderboard": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League",
+      "lowest": 34.0,
       "neighbours": null,
       "omega": false
      }
