@@ -371,6 +371,15 @@
       "lowest": 33.0,
       "neighbours": null,
       "omega": false
+     },
+     "2026-12-02_14-38-26": {
+      "allowed": [],
+      "captured_at": "2026-12-02T14:38:34Z",
+      "copies": 3,
+      "leaderboard": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League",
+      "lowest": 34.0,
+      "neighbours": null,
+      "omega": false
      }
     }
    },
@@ -579,6 +588,15 @@
       "copies": 2,
       "leaderboard": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League",
       "lowest": 34.0,
+      "neighbours": null,
+      "omega": false
+     },
+     "2026-12-02_14-38-26": {
+      "allowed": [],
+      "captured_at": "2026-12-02T14:38:34Z",
+      "copies": 1,
+      "leaderboard": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League",
+      "lowest": 35.0,
       "neighbours": null,
       "omega": false
      }
