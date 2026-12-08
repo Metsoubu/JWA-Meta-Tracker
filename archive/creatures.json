@@ -2805,6 +2805,20 @@
   "name": "Moros Intrepidus",
   "rarity": "epic"
  },
+ "mortem_rex": {
+  "added": "v2.0",
+  "aka": [
+   "Mortem Rex"
+  ],
+  "class": "fierce",
+  "credit": "Body-type icon (same in-game skeleton): Tyrannosaurus rex silhouette by Scott Hartman, CC BY-NC-SA 3.0 (PhyloPic)",
+  "hybrid": "non_hybrid",
+  "img": "img/silhouettes/tyrannosaurus_rex.svg",
+  "imgKind": "body-type",
+  "listed": true,
+  "name": "Mortem Rex",
+  "rarity": "apex"
+ },
  "mutadon": {
   "added": "v3.16",
   "aka": [

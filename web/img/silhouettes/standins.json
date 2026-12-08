@@ -682,6 +682,13 @@
   "status": "ok",
   "via": "monolophosaurus"
  },
+ "mortem_rex": {
+  "checked_at": "2026-12-08T08:00:20+00:00",
+  "path": [
+   "mortem_rex"
+  ],
+  "status": "none"
+ },
  "nanophosaurus": {
   "checked_at": "2026-10-10T01:05:13+00:00",
   "path": [
