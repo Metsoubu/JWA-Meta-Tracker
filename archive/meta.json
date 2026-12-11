@@ -479,6 +479,15 @@
       "lowest": 35.0,
       "neighbours": null,
       "omega": false
+     },
+     "2026-12-10_21-23-36": {
+      "allowed": [],
+      "captured_at": "2026-12-10T21:23:44Z",
+      "copies": 3,
+      "leaderboard": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League",
+      "lowest": 35.0,
+      "neighbours": null,
+      "omega": false
      }
     }
    },
@@ -792,6 +801,15 @@
      "2026-12-09_19-28-20": {
       "allowed": [],
       "captured_at": "2026-12-09T19:28:26Z",
+      "copies": 3,
+      "leaderboard": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League",
+      "lowest": 34.0,
+      "neighbours": null,
+      "omega": false
+     },
+     "2026-12-10_21-23-36": {
+      "allowed": [],
+      "captured_at": "2026-12-10T21:23:44Z",
       "copies": 3,
       "leaderboard": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League",
       "lowest": 34.0,
