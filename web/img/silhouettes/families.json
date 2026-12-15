@@ -799,6 +799,10 @@
   "checked_at": "2026-10-17T21:48:09+00:00",
   "family": "family_013"
  },
+ "koolamimus": {
+  "checked_at": "2026-12-15T13:22:50+00:00",
+  "family": "family_014"
+ },
  "koolasuchus": {
   "checked_at": "2026-11-08T02:34:41+00:00",
   "family": "family_014"
@@ -1037,6 +1041,10 @@
  },
  "ovinnolophosaurus": {
   "checked_at": "2026-10-17T21:51:03+00:00",
+  "family": "family_042"
+ },
+ "ovinnonyx": {
+  "checked_at": "2026-12-15T13:22:52+00:00",
   "family": "family_042"
  },
  "oviraptor_gen_2": {

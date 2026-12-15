@@ -2356,15 +2356,30 @@
   "name": "Koolabourgiana",
   "rarity": "legendary"
  },
+ "koolamimus": {
+  "added": "v3.24",
+  "aka": [
+   "8eb33f2b",
+   "Koolamimus"
+  ],
+  "class": "cunning",
+  "credit": "Body-type icon: Dimetrodon silhouette by Dmitry Bogdanov, CC BY-SA 3.0 (PhyloPic)",
+  "hybrid": "mega_hybrid",
+  "img": "img/silhouettes/dimetrodon_gen_2.svg",
+  "imgKind": "body-type",
+  "listed": true,
+  "name": "Koolamimus",
+  "rarity": "apex"
+ },
  "koolasuchus": {
   "added": "v1.1",
   "aka": [
    "Koolasuchus"
   ],
   "class": "cunning",
-  "credit": "Body-type icon (same in-game skeleton): Diplocaulus silhouette by Gareth Monger, CC BY 3.0 (PhyloPic)",
+  "credit": "Body-type icon (same in-game skeleton): Dimetrodon silhouette by Dmitry Bogdanov, CC BY-SA 3.0 (PhyloPic)",
   "hybrid": "non_hybrid",
-  "img": "img/silhouettes/diplocaulus.svg",
+  "img": "img/silhouettes/dimetrodon_gen_2.svg",
   "imgKind": "body-type",
   "listed": true,
   "name": "Koolasuchus",
@@ -2881,9 +2896,9 @@
    "Nomingia"
   ],
   "class": "cunning",
-  "credit": "Body-type icon (same in-game skeleton): Velociraptor mongoliensis silhouette by Christian A. Masnaghetti, CC BY-SA 3.0 (PhyloPic)",
+  "credit": "Body-type icon (same in-game skeleton): Dilophosaurus wetherilli silhouette by Robert Gay, modified from FunkMonk (Michael B.H.) and T. Michael Keesey., CC BY-SA 3.0 (PhyloPic)",
   "hybrid": "non_hybrid",
-  "img": "img/silhouettes/velociraptor.svg",
+  "img": "img/silhouettes/dilophosaurus.svg",
   "imgKind": "body-type",
   "listed": true,
   "name": "Nomingia",
@@ -2986,6 +3001,21 @@
   "listed": true,
   "name": "Ovinnolophosaurus",
   "rarity": "unique"
+ },
+ "ovinnonyx": {
+  "added": "v3.23",
+  "aka": [
+   "Ovinnonyx",
+   "fa568d54"
+  ],
+  "class": "cunning_fierce",
+  "credit": "Body-type icon: Dilophosaurus wetherilli silhouette by Robert Gay, modified from FunkMonk (Michael B.H.) and T. Michael Keesey., CC BY-SA 3.0 (PhyloPic)",
+  "hybrid": "mega_hybrid",
+  "img": "img/silhouettes/dilophosaurus.svg",
+  "imgKind": "body-type",
+  "listed": true,
+  "name": "Ovinnonyx",
+  "rarity": "apex"
  },
  "oviraptor_gen_2": {
   "added": "v2.18",
@@ -3144,7 +3174,8 @@
  "pelorosuchus": {
   "added": "v3.23",
   "aka": [
-   "2b88a0f8"
+   "2b88a0f8",
+   "Pelorosuchus"
   ],
   "class": "fierce_resilient",
   "credit": "Body-type icon: Peloroplites cedrimontanus silhouette by Matt Dempsey, CC BY 4.0 (PhyloPic)",
@@ -4645,36 +4676,6 @@
   "listed": false,
   "name": "Unidentified creature (788dcb32)",
   "note": "The data source gives no name for this creature (code 788dcb32, first seen 2026-11-06). It is probably Arsionosaurus, Koolatrodon, Peloroplites or Nothrocheirus, but the evidence so far cannot tell which: [Tournament] 2026-11-W1 - Cash Tournament allowed only Rare and Epic creatures; its lowest level is 11; none of its 161 team appearances has omega training; the data source's official name list goes up to game version 3.20, so a creature without any name is from that version or later.",
-  "rarity": "unknown"
- },
- "unmatched-jwadashboard-8eb33f2be857f9d4": {
-  "added": null,
-  "aka": [
-   "8eb33f2b"
-  ],
-  "class": null,
-  "credit": null,
-  "hybrid": null,
-  "img": null,
-  "imgKind": null,
-  "listed": false,
-  "name": "Unidentified creature (8eb33f2b)",
-  "note": "The data source gives no name for this creature (code 8eb33f2b, first seen 2026-11-20). There is not enough evidence yet to tell which creature it is.",
-  "rarity": "unknown"
- },
- "unmatched-jwadashboard-fa568d545202ff34": {
-  "added": null,
-  "aka": [
-   "fa568d54"
-  ],
-  "class": null,
-  "credit": null,
-  "hybrid": null,
-  "img": null,
-  "imgKind": null,
-  "listed": false,
-  "name": "Unidentified creature (fa568d54)",
-  "note": "The data source gives no name for this creature (code fa568d54, first seen 2026-11-11). There is not enough evidence yet to tell which creature it is.",
   "rarity": "unknown"
  },
  "utahraptor": {

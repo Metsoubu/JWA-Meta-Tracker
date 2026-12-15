@@ -560,6 +560,17 @@
   ],
   "status": "none"
  },
+ "koolamimus": {
+  "checked_at": "2026-12-15T13:22:50+00:00",
+  "path": [
+   "koolamimus",
+   "koolatrax",
+   "koolatrodon",
+   "dimetrodon_gen_2"
+  ],
+  "status": "ok",
+  "via": "dimetrodon_gen_2"
+ },
  "koolasuchus": {
   "checked_at": "2026-11-08T02:34:41+00:00",
   "path": [
@@ -728,6 +739,15 @@
    "one_arm_baryonyx"
   ],
   "status": "none"
+ },
+ "ovinnonyx": {
+  "checked_at": "2026-12-15T13:22:52+00:00",
+  "path": [
+   "ovinnonyx",
+   "ovinnolophosaurus"
+  ],
+  "status": "ok",
+  "via": "dilophosaurus"
  },
  "ovylenken": {
   "checked_at": "2026-11-14T13:28:15+00:00",
