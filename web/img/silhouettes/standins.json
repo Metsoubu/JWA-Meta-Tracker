@@ -169,6 +169,17 @@
   ],
   "status": "none"
  },
+ "arsicosaurus_lux": {
+  "checked_at": "2026-12-17T14:36:33+00:00",
+  "path": [
+   "arsicosaurus_lux",
+   "arsionotops",
+   "arsionosaurus",
+   "arsinoitherium"
+  ],
+  "status": "ok",
+  "via": "arsinoitherium"
+ },
  "atrocodistis": {
   "checked_at": "2026-11-13T23:34:13+00:00",
   "path": [
