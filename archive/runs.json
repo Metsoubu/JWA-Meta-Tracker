@@ -1,6 +1,15 @@
 [
  {
   "error": "",
+  "finished_at": "2027-01-01T15:26:44Z",
+  "message": "Imported 1 new snapshot(s). Game version 3.24.42. Roster refreshed: 534 creatures.",
+  "new_snapshots": 1,
+  "started_at": "2027-01-01T15:26:43Z",
+  "status": "success",
+  "trigger": "scheduled"
+ },
+ {
+  "error": "",
   "finished_at": "2027-01-01T06:40:48Z",
   "message": "No new snapshots yet; everything the source has published is already saved. Game version 3.24.42. Roster refreshed: 534 creatures.",
   "new_snapshots": 0,
@@ -528,15 +537,6 @@
   "new_snapshots": 1,
   "started_at": "2026-12-16T08:58:58Z",
   "status": "success",
-  "trigger": "scheduled"
- },
- {
-  "error": "",
-  "finished_at": "2026-12-15T19:28:07Z",
-  "message": "No new snapshots yet; everything the source has published is already saved. Game version 3.24.42. Roster refreshed: 531 creatures.",
-  "new_snapshots": 0,
-  "started_at": "2026-12-15T19:28:06Z",
-  "status": "no_new_data",
   "trigger": "scheduled"
  }
 ]
